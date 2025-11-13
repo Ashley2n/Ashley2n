@@ -1,5 +1,14 @@
 ## Hi there 👋
 
+I am Ashley Abongwa, a Software Developer based in the United States. I enjoy building things that provide value to others; the idea of making someone's day brighter because of an action I took is very rewarding.
+
+My technology stack includes React, Python, Java, .NET, and COBOL. I am currently learning more about Cobol, and Frameworks like Flask and Next.js
+
+- ⚡ 2 Truth and a Lie:
+   - I Love Cooking
+   - I am 6'2
+   - I have a Phd in Mathematics
+
 <!--
 **Ashley2n/Ashley2n** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
