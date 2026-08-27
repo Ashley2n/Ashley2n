@@ -1,25 +1,25 @@
-## Hi there 👋
+## Hi, I'm Ashley 👋
 
-I am Ashley Abongwa, a Software Developer based in the United States. I enjoy building things that provide value to others; the idea of making someone's day brighter because of an action I took is very rewarding.
+Software Developer based in the United States, building full-stack web applications with React, Next.js, and .NET. I like shipping things that make someone's day a little easier — that's usually the part of the job I enjoy most.
 
-My technology stack includes React, Python, Java, .NET, and COBOL. I am currently learning more about Cobol, and Frameworks like Flask and Next.js
+**Currently:**
+- 🎓 Recently graduated from Indian Hills Community College with a degree in Computer Software Development.
+- 🏢 Actively looking for job opportunities in software development.
+- 🌱 Learning about agentic workflows, architectural patterns, and system design.
 
-- ⚡ 2 Truth and a Lie:
-   - I Love Cooking
-   - I am 6'2
-   - I have a Phd in Mathematics
+**Stack I build with:**
+ `React` · `.NET` · `Python` · `Java`
 
-<!--
-**Ashley2n/Ashley2n** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Featured projects:**
+- 🔗 [portfolioV2](https://github.com/Ashley2n/portfolioV2) — this portfolio site, built with Next.js, Prisma, and Docker, with CI/CD
+- 🍽️ [DineDirect](https://github.com/Ashley2n/DineDirect) — full-stack food ordering platform with Stripe payments (6-person team)
+- 🎮 [CookQuest](https://github.com/Ashley2n/GreenHorns) — Flask/SQLite game built in a 3-day hackathon (5-person team)
 
-Here are some ideas to get you started:
+**Find me:** [Portfolio](https://portfolio.aabongwa.dev) · [LinkedIn](https://linkedin.com/in/aabongwa) 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+⚡ **2 Truths and a Lie:**
+- I love cooking
+- My favorite language is `COBOL`.
+- I'm an early bird
